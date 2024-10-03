@@ -162,3 +162,21 @@ Problem:
 * 2-3 potential visit dates need to be provided
 * Ideally 9-5
 * Stick to the weekdays
+# October 2nd 2024
+## Members Present:
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631 
+* Sarah Abellard 40184667
+* Nour Hassoun 40233077
+* Suha Abu Bakr 40120785
+* Inas Fawzi 40208675
+* Flora Avakian 40158192
+* Yousef Enein 40115494
+## Location:
+In person at CSF factory 429 Rue des Industries, Repentigny, J5Z 4Y8
+## Meeting Minutes:
+We were given a tour of one of their factories, and explained how their process works, and what problems come up at each phase of their process.
+### Notes by Inas:
+[CSF Oct 2 visit_241002_113924 (1).pdf](https://github.com/user-attachments/files/17247577/CSF.Oct.2.visit_241002_113924.1.pdf)
+### Notes by Sarah:
+### Videos and Recordings:
