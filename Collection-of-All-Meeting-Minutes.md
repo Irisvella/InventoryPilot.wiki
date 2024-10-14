@@ -11,11 +11,11 @@ Welcome to the InventoryPilot meeting minutes wiki!
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-## Meeting Minutes
+### Notes
 Formulated lists of questions to ask our potential stakeholders
 
 # September 11th 2024 Meeting
-## Members Present:
+### Members Present:
 * Andy Sun 40192040
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
@@ -26,11 +26,11 @@ Formulated lists of questions to ask our potential stakeholders
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-## Meeting Minutes:
+### Notes:
 Completed the project overview document all together as a team.
 
 # September 18th 2024 Meeting
-## Members Present:
+### Members Present:
 * Andy Sun 40192040
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
@@ -41,7 +41,7 @@ Completed the project overview document all together as a team.
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-## Meeting Minutes:
+### Notes:
 1. **Schedule the zoom meeting with the actual stakeholder**
 2. **Breakdown teacher video lecture**
 > 3. **Questions for stakeholder zoom meeting:**
@@ -61,7 +61,7 @@ Completed the project overview document all together as a team.
 > * What do you mean by real time KPI , what do you expect from the AI .
 
 # September 25th 2024 Meeting
-## Members Present:
+### Members Present:
 * Andy Sun 40192040
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
@@ -72,14 +72,14 @@ Completed the project overview document all together as a team.
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-## Meeting Minutes:
+### Notes:
 -when is the meeting
 figuring out a date for our first stakeholder meeting through zoom: tentative for friday 27 9am
 
 talked about the documentation
 
 # October 2nd 2024 Meeting
-## Members Present:
+### Members Present:
 * Andy Sun 40192040
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
@@ -90,11 +90,12 @@ talked about the documentation
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-## Meeting Minutes:
+Note taker: Andy 
+### Meeting Minutes:
 Debrief from real-life meeting at stakeholder's warehouse. Identify key issues from the stakeholder and propose solutions. Preparation of a presentation to the stakeholder to present our solutions and project ideas. 
 
 # October 9th 2024 Meeting
-## Members Present:
+### Members Present:
 * Andy Sun 40192040
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
@@ -104,12 +105,15 @@ Debrief from real-life meeting at stakeholder's warehouse. Identify key issues f
 * Inas Fawzi 40208675
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-## Meeting Minutes:
+Absent: 
+* Flora Avakian 40158192 
+Note taker: Andy
+### Meeting Minutes:
 Spent the meeting to work on a presentation on AI for the stakeholder explaining what AI is, what is can and cannot do, and its limitation. Proposal of solutions for the stakeholder's challenges
 
 
 # October 14th 2024 Meeting
-## Members Present
+### Members Present
 * Andy Sun 40192040
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
@@ -119,12 +123,14 @@ Spent the meeting to work on a presentation on AI for the stakeholder explaining
 * Inas Fawzi 40208675
 * Flora Avakian 40158192
 * Yousef Enein 40115494
-
+Absent: 
+* Megan Coscia 40214186
+Note taker: Suha
+###Notes
 Meeting Agenda
 * Stakeholder Questions/Requirements Analysis
 * Distributing Work
-
-## Meeting Minutes
+Meeting Minutes
 ### Requirements Analysis
 - **Dashboard Requirements Analysis**
   - What numbers or metrics do you want to measure on your dashboard?
@@ -145,7 +151,7 @@ Meeting Agenda
   - Are you able to give us a digital tour/tutorial of the current ERP and its use? Ideally, this tour would focus on parts of the ERP that may potentially concern us or that you want us to work with.
   - Are you able to give us access to the ERP (eg credentials)
 
-### Task Distribution [Due Date: October 16th by 6pm]
+### Action items [Due Date: October 16th by 6pm]
 - Risks
   - Andy
   - Inas
