@@ -80,7 +80,7 @@ talked about the documentation
 
 # October 2nd 2024 Meeting
 ### Members Present:
-* Andy Sun 40192040
+* Andy Sun 40192040 (Note taker) 
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
 * Sarah Abellard 40184667
@@ -90,13 +90,12 @@ talked about the documentation
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-Note taker: Andy 
 ### Meeting Minutes:
 Debrief from real-life meeting at stakeholder's warehouse. Identify key issues from the stakeholder and propose solutions. Preparation of a presentation to the stakeholder to present our solutions and project ideas. 
 
 # October 9th 2024 Meeting
 ### Members Present:
-* Andy Sun 40192040
+* Andy Sun 40192040 (Note taker) 
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
 * Sarah Abellard 40184667
@@ -105,9 +104,8 @@ Debrief from real-life meeting at stakeholder's warehouse. Identify key issues f
 * Inas Fawzi 40208675
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-Absent: 
+###Absent: 
 * Flora Avakian 40158192 
-Note taker: Andy
 ### Meeting Minutes:
 Spent the meeting to work on a presentation on AI for the stakeholder explaining what AI is, what is can and cannot do, and its limitation. Proposal of solutions for the stakeholder's challenges
 
@@ -119,13 +117,12 @@ Spent the meeting to work on a presentation on AI for the stakeholder explaining
 * Christa Abou Arraje 40226631 
 * Sarah Abellard 40184667
 * Nour Hassoun 40233077
-* Suha Abu Bakr 40120785
+* Suha Abu Bakr 40120785 (Note taker) 
 * Inas Fawzi 40208675
 * Flora Avakian 40158192
 * Yousef Enein 40115494
-Absent: 
+###Absent: 
 * Megan Coscia 40214186
-Note taker: Suha
 ###Notes
 Meeting Agenda
 * Stakeholder Questions/Requirements Analysis
