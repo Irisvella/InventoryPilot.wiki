@@ -104,7 +104,7 @@ Debrief from real-life meeting at stakeholder's warehouse. Identify key issues f
 * Inas Fawzi 40208675
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-###Absent: 
+### Absent: 
 * Flora Avakian 40158192 
 ### Meeting Minutes:
 Spent the meeting to work on a presentation on AI for the stakeholder explaining what AI is, what is can and cannot do, and its limitation. Proposal of solutions for the stakeholder's challenges
@@ -121,9 +121,9 @@ Spent the meeting to work on a presentation on AI for the stakeholder explaining
 * Inas Fawzi 40208675
 * Flora Avakian 40158192
 * Yousef Enein 40115494
-###Absent: 
+### Absent: 
 * Megan Coscia 40214186
-###Notes
+### Notes
 Meeting Agenda
 * Stakeholder Questions/Requirements Analysis
 * Distributing Work
