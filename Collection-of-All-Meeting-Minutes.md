@@ -90,7 +90,7 @@ talked about the documentation
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
-### Meeting Minutes:
+### Notes:
 Debrief from real-life meeting at stakeholder's warehouse. Identify key issues from the stakeholder and propose solutions. Preparation of a presentation to the stakeholder to present our solutions and project ideas. 
 
 # October 9th 2024 Meeting
@@ -106,7 +106,7 @@ Debrief from real-life meeting at stakeholder's warehouse. Identify key issues f
 * Megan Coscia 40214186
 ### Absent: 
 * Flora Avakian 40158192 
-### Meeting Minutes:
+### Notes:
 Spent the meeting to work on a presentation on AI for the stakeholder explaining what AI is, what is can and cannot do, and its limitation. Proposal of solutions for the stakeholder's challenges
 
 
