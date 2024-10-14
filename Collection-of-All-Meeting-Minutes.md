@@ -77,3 +77,59 @@ Completed the project overview document all together as a team.
 figuring out a date for our first stakeholder meeting through zoom: tentative for friday 27 9am
 
 talked about the documentation
+
+# October 14th 2024 Meeting
+## Members Present
+* Andy Sun 40192040
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631 
+* Sarah Abellard 40184667
+* Nour Hassoun 40233077
+* Suha Abu Bakr 40120785
+* Inas Fawzi 40208675
+* Flora Avakian 40158192
+* Yousef Enein 40115494
+
+Meeting Agenda
+* Stakeholder Questions/Requirements Analysis
+* Distributing Work
+
+## Meeting Minutes
+### Requirements Analysis
+- **Dashboard Requirements Analysis**
+  - What numbers or metrics do you want to measure on your dashboard?
+  - How are those metrics currently measured and stored?
+  - What features do you want on the management dashboard?
+  - Who will be using the dashboard? Please categorize the users and define the user groups’ desired features
+- **Data Retrieval**
+  - Where is the data used for metrics/management dashboard stored?
+  - What is this data? (format, type of data, etc.)
+- **Scheduling Requirements Analysis**
+  - How does scheduling work right now (from start to finish in detail)?
+  - What part of the process do you want us to schedule?
+- **Order Process Analysis**
+  - What are the department dependencies? When an order comes in, what is the scheduling order and dependencies between departments from start to completion of the order?
+  - Is the information of the order stored digitally somehow and if so where?
+  - Please provide a real life example of an order you've received so we can see the information.
+- **ERP Requirements Analysis**
+  - Are you able to give us a digital tour/tutorial of the current ERP and its use? Ideally, this tour would focus on parts of the ERP that may potentially concern us or that you want us to work with.
+  - Are you able to give us access to the ERP (eg credentials)
+
+### Task Distribution [Due Date: October 16th by 6pm]
+- Risks
+  - Andy
+  - Inas
+- Legal and Ethical Issues
+  - Sarah 
+  - Fatou
+- Economic
+  - Flora
+- Personas
+  - Christa
+  - Suha
+- Other Tasks
+  - Researching database options
+    - Everyone
+  - Transferring all meeting minutes to Github
+    - Andy
+    - Suha
