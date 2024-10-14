@@ -1,6 +1,6 @@
 Welcome to the InventoryPilot meeting minutes wiki!
 # September 4th 2024 Meeting
-## Members Present:
+### Members Present:
 * Andy Sun 40192040
 * Fatoumata Binta Barry 40213443
 * Christa Abou Arraje 40226631 
