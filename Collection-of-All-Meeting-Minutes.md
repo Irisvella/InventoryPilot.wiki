@@ -133,3 +133,5 @@ Meeting Agenda
   - Transferring all meeting minutes to Github
     - Andy
     - Suha
+  - Convert Task Distribution to Github Issues
+    - Christa
