@@ -1,5 +1,3 @@
-# Welcome to the InventoryPilot wiki!
-
 ## Table of Contents
 
 - [Collection of All Meeting Minutes](Collection-of-All-Meeting-Minutes)
