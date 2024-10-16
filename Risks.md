@@ -1,1 +1,1 @@
--Add risks
+The biggest risk tied to our project is the AI/ML aspect of it. The AI model may not achieve satisfactory accuracy levels when it comes to scheduling, predicting material requirements, and task allocation. To address this risk, we are training the model early in order to mitigate potential consequences of an inaccurate AI. We are also requesting access to training data from our stakeholder early.  
