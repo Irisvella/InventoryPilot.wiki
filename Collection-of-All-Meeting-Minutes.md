@@ -176,9 +176,9 @@ Meeting Minutes
 * Christa Abou Arraje 40226631 
 * Sarah Abellard 40184667
 * Nour Hassoun 40233077
-* Suha Abu Bakr 40120785 (Note taker) 
+* Suha Abu Bakr 40120785  
 * Inas Fawzi 40208675
-* Flora Avakian 40158192
+* Flora Avakian 40158192 (Note taker)
 * Yousef Enein 40115494
 * Megan Coscia 40214186
 Meeting Agenda
