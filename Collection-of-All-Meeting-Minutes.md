@@ -168,3 +168,34 @@ Meeting Minutes
     - Suha
   - Convert Task Distribution to Github Issues
     - Christa
+
+# October 16th 2024 Meeting
+### Members Present
+* Andy Sun 40192040
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631 
+* Sarah Abellard 40184667
+* Nour Hassoun 40233077
+* Suha Abu Bakr 40120785 (Note taker) 
+* Inas Fawzi 40208675
+* Flora Avakian 40158192
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+Meeting Agenda
+* Stakeholder Questions/Requirements Analysis
+* Distributing Work
+### Notes:
+- Stakeholder Answers Discussion: We reviewed the stakeholder responses regarding dashboard metrics, data retrieval, and scheduling requirements. Each main area was discussed and we identified some areas where further clarification is needed.
+- Tech Stack Discussion: We considered two options for the tech stack:Django with React or Node.js with Next.js. 
+### Action items 
+User stories (due date : Thursday oct 16th) 
+*  Yousef
+*  Andy
+*  Flora
+*  Inas
+
+Figma mockup (due date: Sunday oct 20th)
+*  Megan
+*  Suha
+*  Fatou
+*  Christa
