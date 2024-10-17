@@ -6,4 +6,5 @@
 - [Risks](Risks)
 - [Legal and Ethical Issues](Legal-and-Ethical-Issues)
 - [Economic Impact](Economic-Impact)
+- [Personas](Personas)
 
