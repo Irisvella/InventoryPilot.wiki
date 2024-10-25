@@ -199,3 +199,43 @@ Figma mockup (due date: Sunday oct 20th)
 *  Suha
 *  Fatou
 *  Christa
+
+# October 23rd 2024 Meeting
+### Members Present
+* Andy Sun 40192040
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631 
+* Sarah Abellard 40184667
+* Nour Hassoun 40233077
+* Suha Abu Bakr 40120785  
+* Flora Avakian 40158192
+* Yousef Enein 40115494
+* Megan Coscia 40214186 (Note taker)
+Meeting Agenda
+* Iteration progress
+* Task distribution
+### Notes:
+* Ideal deliverables for Oct 27 deadline:
+  * Finish documentation on the wiki
+  * Create Figma mockups for the warehouse management dashboard, sign in, inventory overview/details on side page
+  * Architecture diagrams (can be started with info from user stories):
+    * domain model, architecture diagram, entity-relation diagram 
+    * note: to be finalized once client data has been shared
+  * After communicating with the professor, document our thought process on why we did not go with all the AI features the company was interested in
+    * Include requirement analysis presentation shown to the client
+    * Make a document with our thought process from beginning until now
+    * Create GitHub issues that would summarize our investigation and discussions on requirement analysis, such as our thought process on each idea proposed by the stakeholder that we decided against pursuing (ie. sheet detection and cutting feature)
+    * Elaborate more in meeting minutes
+* Figma discussion:
+  * General layout of warehouse manager dashboard and sign in page has been designed
+  * No need for signup page since admin will create new accounts
+  * Admin dashboard and inventory pages to be made for this iteration
+* Deadline reminder: All architecture diagrams and code demo to be done for November 10
+
+### Action items (due Oct 28)
+* Figma ending: Megan and Christa
+* Architecture diagram: Flora and Sarah
+* Entity-relation diagram: Yousef and Suha
+* Github issues: Inas
+* Documentation: Andy
+* Meeting minutes: Nour and Fatou
