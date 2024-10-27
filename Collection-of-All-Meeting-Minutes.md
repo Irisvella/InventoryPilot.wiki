@@ -11,6 +11,7 @@ Welcome to the InventoryPilot meeting minutes wiki!
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
+### Note taker: Fatoumata
 ### Notes
 Formulated lists of questions to ask our potential stakeholders ( we had two at the time ) 
 ### Action Items:
@@ -45,6 +46,7 @@ Formulated lists of questions to ask our potential stakeholders ( we had two at 
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
+### Note taker: Sarah
 ### Notes:
 1. **Schedule the zoom meeting with the actual stakeholder**
 2. **Breakdown teacher video lecture**
@@ -81,6 +83,7 @@ Formulated lists of questions to ask our potential stakeholders ( we had two at 
 * Flora Avakian 40158192
 * Yousef Enein 40115494
 * Megan Coscia 40214186
+### Note taker: Inas
 ### Notes:
 * Begin drafting the documentation.
 * Decided on the final date for the first stakeholder Zoom meeting: Friday, Sept 27 at 9AM
@@ -114,6 +117,7 @@ Formulated lists of questions to ask our potential stakeholders ( we had two at 
 * Inas Fawzi 40208675
 * Yousef Enein 40115494
 * Megan Coscia 40214186
+### Note taker: Suha
 ### Absent: 
 * Flora Avakian 40158192 
 ### Notes:
