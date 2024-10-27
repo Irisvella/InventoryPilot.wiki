@@ -12,7 +12,9 @@ Welcome to the InventoryPilot meeting minutes wiki!
 * Yousef Enein 40115494
 * Megan Coscia 40214186
 ### Notes
-Formulated lists of questions to ask our potential stakeholders
+Formulated lists of questions to ask our potential stakeholders ( we had two at the time ) 
+### Action Items:
+* Pick the stakeholder who provided the most effective answers to our questions and identified the most relevant issue to address.
 
 # September 11th 2024 Meeting
 ### Members Present:
@@ -27,7 +29,9 @@ Formulated lists of questions to ask our potential stakeholders
 * Yousef Enein 40115494
 * Megan Coscia 40214186
 ### Notes:
-Completed the project overview document all together as a team.
+* Completed the project overview document all together as a team.
+### Action Items:
+* Watch live or recorded teacher lecture on Capstone breakdown -Everyone
 
 # September 18th 2024 Meeting
 ### Members Present:
@@ -44,6 +48,7 @@ Completed the project overview document all together as a team.
 ### Notes:
 1. **Schedule the zoom meeting with the actual stakeholder**
 2. **Breakdown teacher video lecture**
+3. **Drafted stakeholder questions:**
 > 3. **Questions for stakeholder zoom meeting:**
 > *  Who is using it ? (Will it only be a manager using it, or also employees,etc?)
 > *  What are your metrics of performance? time etc..? 
@@ -59,6 +64,10 @@ Completed the project overview document all together as a team.
 > * Lifecycle of a piece of inventory? Lifecycle of a material…?
 > * Can you give us a life cycle of an order , your process  step by step – what you do now
 > * What do you mean by real time KPI , what do you expect from the AI .
+### Action Items:
+* Finalize Zoom meeting date.
+* Prepare for stakeholder meeting: Everyone – Review stakeholder questions by Sept 24th.
+
 
 # September 25th 2024 Meeting
 ### Members Present:
@@ -73,10 +82,8 @@ Completed the project overview document all together as a team.
 * Yousef Enein 40115494
 * Megan Coscia 40214186
 ### Notes:
--when is the meeting
-figuring out a date for our first stakeholder meeting through zoom: tentative for friday 27 9am
-
-talked about the documentation
+* Begin drafting the documentation.
+* Decided on the final date for the first stakeholder Zoom meeting: Friday, Sept 27 at 9AM
 
 # October 2nd 2024 Meeting
 ### Members Present:
@@ -91,7 +98,10 @@ talked about the documentation
 * Yousef Enein 40115494
 * Megan Coscia 40214186
 ### Notes:
-Debrief from real-life meeting at stakeholder's warehouse. Identify key issues from the stakeholder and propose solutions. Preparation of a presentation to the stakeholder to present our solutions and project ideas. 
+* Visit and Debrief from real-life meeting at stakeholder's warehouse to understand their whole order cycle.
+* Identify key issues from the stakeholder and proposed solutions.
+### Action Items:
+* Preparation of a presentation to the stakeholder to present our solutions and project ideas. 
 
 # October 9th 2024 Meeting
 ### Members Present:
@@ -107,8 +117,10 @@ Debrief from real-life meeting at stakeholder's warehouse. Identify key issues f
 ### Absent: 
 * Flora Avakian 40158192 
 ### Notes:
-Spent the meeting to work on a presentation on AI for the stakeholder explaining what AI is, what is can and cannot do, and its limitation. Proposal of solutions for the stakeholder's challenges
-
+* Worked on a presentation explaining AI’s capabilities and limitations ( what it can or can't do to be in the same board with the stakeholder to be on the same board as him ) 
+* Proposed AI-based solutions to stakeholder’s challenges .
+### Action Items:
+* Clear distribution of documentation tasks for each team member 
 
 # October 14th 2024 Meeting
 ### Members Present
@@ -129,7 +141,7 @@ Meeting Agenda
 * Distributing Work
 Meeting Minutes
 ### Requirements Analysis
-- **Dashboard Requirements Analysis**
+- **Conducted Dashboard Requirements Analysis**
   - What numbers or metrics do you want to measure on your dashboard?
   - How are those metrics currently measured and stored?
   - What features do you want on the management dashboard?
@@ -148,7 +160,8 @@ Meeting Minutes
   - Are you able to give us a digital tour/tutorial of the current ERP and its use? Ideally, this tour would focus on parts of the ERP that may potentially concern us or that you want us to work with.
   - Are you able to give us access to the ERP (eg credentials)
 
-### Action items [Due Date: October 16th by 6pm]
+### Action items:
+* completion by each team member of their tasks [Due Date: October 16th by 6pm]
 - Risks
   - Andy
   - Inas
@@ -162,10 +175,12 @@ Meeting Minutes
   - Suha
 - Other Tasks
   - Researching database options
-    - Everyone
+    - **Everyone**
   - Transferring all meeting minutes to Github
     - Andy
     - Suha
+    - Fatoumata
+
   - Convert Task Distribution to Github Issues
     - Christa
 
@@ -233,9 +248,9 @@ Meeting Agenda
 * Deadline reminder: All architecture diagrams and code demo to be done for November 10
 
 ### Action items (due Oct 28)
-* Figma ending: Megan and Christa
+* Figma Completion: Megan Christa and Fatou
 * Architecture diagram: Flora and Sarah
 * Entity-relation diagram: Yousef and Suha
 * Github issues: Inas
 * Documentation: Andy
-* Meeting minutes: Nour and Fatou
+* Update Meeting Minutes: Nour and Fatou
