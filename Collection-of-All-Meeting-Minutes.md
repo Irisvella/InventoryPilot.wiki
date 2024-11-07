@@ -258,3 +258,26 @@ Meeting Agenda
 * Github issues: Inas
 * Documentation: Andy
 * Update Meeting Minutes: Nour and Fatou
+
+# October 30th 2024 Meeting
+### Members Present
+* Andy Sun 40192040
+* Fatoumata Binta Barry 40213443
+* Nour Hassoun 40233077
+* Suha Abu Bakr 40120785  
+* Flora Avakian 40158192
+* Yousef Enein 40115494
+Meeting Agenda
+* Iteration progress
+* Discussion about the stakeholder meeting 
+### Notes 
+Stakeholder Expectations and Features:
+* After multiple discussions with stakeholders, the team confirmed the core requirements for the ERP integration. The key features that need implementation are:
+  * Automated task reminders and item processing times for warehouse workers.
+  * An AI-driven dashboard to track demand based on historical data.
+  * System to minimize errors by automating count adjustments based on worker feedback.
+* Tech Stack Decision:
+The team agreed on using React for the front end, Django for the backend, and MySQL for the database, considering project requirements and stakeholder feedback.
+### Action Items:
+* Finalize Figma Designs: Ensure that Figma mockups for the warehouse management dashboard, login page, and inventory details are aligned with stakeholder feedback.
+* Request Data from Stakeholders: Follow up with stakeholders to obtain necessary data .
