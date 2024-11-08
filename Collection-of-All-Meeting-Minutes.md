@@ -265,7 +265,7 @@ Meeting Agenda
 * Fatoumata Binta Barry 40213443
 * Nour Hassoun 40233077
 * Suha Abu Bakr 40120785  
-* Flora Avakian 40158192
+* Flora Avakian 40158192 (Note taker)
 * Yousef Enein 40115494
 Meeting Agenda
 * Iteration progress
@@ -281,3 +281,42 @@ The team agreed on using React for the front end, Django for the backend, and My
 ### Action Items:
 * Finalize Figma Designs: Ensure that Figma mockups for the warehouse management dashboard, login page, and inventory details are aligned with stakeholder feedback.
 * Request Data from Stakeholders: Follow up with stakeholders to obtain necessary data .
+
+# November 6th 2024 Meeting
+### Members Present
+* Andy Sun 40192040
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631 
+* Sarah Abellard 40184667
+* Nour Hassoun 40233077
+* Suha Abu Bakr 40120785  
+* Flora Avakian 40158192 (Note taker)
+* Yousef Enein 40115494
+* Megan Coscia 40214186 
+Meeting Agenda
+* Discussion of tasks to complete for Release 1
+### Notes 
+* Task Division and Responsibilities:
+Clearly outlined each team member’s responsibilities for Release 1 deliverables
+* Tech Stack Confirmation:
+Confirmed the tech stack (React for front end, Django for backend, and MySQL for the database) to ensure all members are aligned on setup and tools.
+* Presentation Preparation:
+Discussed the structure and content for the upcoming presentation.
+### Action Items:
+* Domain Diagram Draft:
+Assigned to Flora, Nour, and Andy to draft the domain diagram for Release 1.
+* Figma Video for Stakeholder:
+The Figma team will create a video presentation of the design mockups to share with the stakeholder for feedback.
+* Plan for Next Iteration and Rollout Strategy:
+Flora, Megan, and Nour will collaborate on developing a detailed plan for the next project iteration and defining the rollout strategy.
+* Miscellaneous Documentation Tasks:
+Inas will handle the following tasks:
+Justification of the tech stack
+Addition of the MIT License
+Preparation of the NDA
+Writing statements on societal risks and diversity considerations
+* Logging Feature Implementation:
+Assigned to Andy, Megan, and Suha for implementing and testing the logging feature.
+* README Update:
+Suha will update the README file to reflect the current project status and provide necessary instructions.
+
