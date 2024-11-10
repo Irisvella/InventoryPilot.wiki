@@ -7,4 +7,5 @@
 - [Legal and Ethical Issues](Legal-and-Ethical-Issues)
 - [Economic Impact](Economic-Impact)
 - [Personas](Personas)
+- [Next Iteration Plan and Rollout Strategy](https://github.com/christa-ux/InventoryPilot/wiki/Next-Iteration-Plan-and-Rollout-Strategy)
 
