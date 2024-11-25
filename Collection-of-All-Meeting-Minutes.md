@@ -4,6 +4,7 @@ Welcome to the InventoryPilot meeting minutes wiki!
 ### Members Present:
 * Andy Sun 40192040 
 * Fatoumata Binta Barry 40213443
+* Nour Hassoun 40233077
 * Christa Abou Arraje 40226631
 * Sarah Abellard 40184667
 * Suha Abu Bakr 40120785
