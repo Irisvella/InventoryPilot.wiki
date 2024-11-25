@@ -1,4 +1,25 @@
 Welcome to the InventoryPilot meeting minutes wiki!
+
+# November 20 2024 Meeting
+### Members Present:
+* Andy Sun 40192040 
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Inas Fawzi 40208675
+* Flora Avakian 40158192
+* Yousef Enein 40115494 (Note taker)
+* Megan Coscia 40214186
+### Notes:
+* Reskins Vs Kanbans : Reskins are the base parts used in many orders (like the base skeleton) where as Kanbans are the extra parts * used to make different types of items. Like options on a car. 
+* We need a list of machines available with the assumptions/the estimates of which machines perform better for what tasks 
+* What is the timeframe that they want orders to start being taken into consideration? 1 month before or more?  
+### Action Items:
+* Meet up again in the next couple of days as we need to finish up system flow 
+
+
+
 # September 4th 2024 Meeting
 ### Members Present:
 * Andy Sun 40192040
