@@ -5,7 +5,7 @@
 * Christa Abou Arraje 40226631 
 * Sarah Abellard 40184667
 * Nour Hassoun 40233077
-* Suha Abu Bakr 40120785
+* Suha Abubakr 40120785
 * Inas Fawzi 40208675
 * Flora Avakian 40158192
 * Yousef Enein 40115494
@@ -168,7 +168,7 @@ Problem:
 * Christa Abou Arraje 40226631 
 * Sarah Abellard 40184667
 * Nour Hassoun 40233077
-* Suha Abu Bakr 40120785
+* Suha Abubakr 40120785
 * Inas Fawzi 40208675
 * Flora Avakian 40158192
 * Yousef Enein 40115494
@@ -184,7 +184,7 @@ We were given a tour of one of their factories, and explained how their process 
 # October 30th 2024
 ## Members Present:
 * Yousef Enein 40115494
-* Suha Abu Bakr 40120785
+* Suha Abubakr 40120785
 * Inas Fawzi 40208675
 * Sarah Abellard 40184667
 * Andy Sun 40192040
