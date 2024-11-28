@@ -180,6 +180,7 @@ We were given a tour of one of their factories, and explained how their process 
 [CSF Oct 2 visit_241002_113924 (1).pdf](https://github.com/user-attachments/files/17247577/CSF.Oct.2.visit_241002_113924.1.pdf)
 ### Notes by Sarah:
 ### Videos and Recordings:
+[Drive Link](https://drive.google.com/drive/folders/1CK5taDCpnOlYaLXZSJwS6zQkQXsZhED2?usp=sharing)
 # October 30th 2024
 ## Members Present:
 * Yousef Enein 40115494
@@ -190,3 +191,4 @@ We were given a tour of one of their factories, and explained how their process 
 ## Location:
 In person at CSF factory 429 Rue des Industries, Repentigny, J5Z 4Y8
 ## Videos, Images, Notes:
+[Drive Link](https://drive.google.com/drive/folders/1-Cv7AoNt0-jgyvdD8TyHUthFQiHIw125?usp=sharing)
