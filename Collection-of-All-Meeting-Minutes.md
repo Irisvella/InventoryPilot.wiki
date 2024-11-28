@@ -371,3 +371,8 @@ Suha will update the README file to reflect the current project status and provi
 * do analysis for Monday 8am meeting (everyone looks at every file)
 * Wednesday meeting: create workflow of the entire system
 * finish ERD
+### Additional Notes:
+Megan's notes:
+https://liveconcordia-my.sharepoint.com/:w:/g/personal/m_coscia_live_concordia_ca/EXwU5tizbYVKoxGtA7Sd7e8B22TNbdOSD3-xQRPVX0p8bQ?e=mNJfSd
+Christa's notes:
+https://docs.google.com/document/d/16R5WnGbbkv-mGk0fkZ0FgtLfmCTKfPzcqPFfrimcdAE/edit?usp=sharing
