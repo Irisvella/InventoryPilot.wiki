@@ -342,3 +342,32 @@ Assigned to Andy, Megan, and Suha for implementing and testing the logging featu
 * README Update:
 Suha will update the README file to reflect the current project status and provide necessary instructions.
 
+# November 13th 2024 Meeting
+### Members Present
+* Andy Sun 40192040
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631 
+* Sarah Abellard 40184667
+* Nour Hassoun 40233077
+* Suha Abu Bakr 40120785  
+* Yousef Enein 40115494
+* Megan Coscia 40214186 (note taker)
+### Meeting Agenda
+* Discuss the files received from the stakeholder
+### Notes 
+* files are complicated, cant try to understand everything on our own
+* potential idea: each person try to understand some files and then share the info to everyone
+* potential idea: work on a feature and then figure out which files are needed and then try to understand them
+* answer louis (stakeholder): left on read for a few days (4 days)
+  * side bar: part of template so it is not directly related to any user stories
+  * pick a person to be the correspondor -> Youssef (will be in charge of checking the csf discord channel and @ the necessary people
+* we need to plan next iterations:
+  * need more structure and need to decide what we want to turn in
+  * by the end: what should we have achieved:
+    * focus on management dashboard:
+      * all files need to be analyzed to start development of this
+    * and possibly task management	
+### Action Items:
+* do analysis for Monday 8am meeting (everyone looks at every file)
+* Wednesday meeting: create workflow of the entire system
+* finish ERD
