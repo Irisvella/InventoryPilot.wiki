@@ -374,3 +374,8 @@ https://docs.google.com/document/d/16R5WnGbbkv-mGk0fkZ0FgtLfmCTKfPzcqPFfrimcdAE/
 * What is the timeframe that they want orders to start being taken into consideration? 1 month before or more?  
 ### Action Items:
 * Meet up again in the next couple of days as we need to finish up system flow 
+
+
+### Figma presentation link: 
+
+https://vimeo.com/1027110168/ecb97a8799?share=copy
