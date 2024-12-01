@@ -400,6 +400,24 @@ https://docs.google.com/document/d/16R5WnGbbkv-mGk0fkZ0FgtLfmCTKfPzcqPFfrimcdAE/
 
 https://vimeo.com/1027110168/ecb97a8799?share=copy
 
+# November 27 2024 Meeting
+### Members Present:
+* Andy Sun 40192040 
+* Fatoumata Binta Barry 40213443
+* Nour Hassoun 40233077
+* Christa Abou Arraje 40226631
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Inas Fawzi 40208675
+* Flora Avakian 40158192
+* Yousef Enein 40115494 
+* Megan Coscia 40214186
+### Notes:
+* Finished the software flow
+### Action Items: 
+* Send the stakeholder the list of questions 
+* Meet later this week to separate development tasks
+
 # November 30 2024 Meeting
 ### Members Present:
 * Andy Sun 40192040 (Note taker)
