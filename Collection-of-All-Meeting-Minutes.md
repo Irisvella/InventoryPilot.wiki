@@ -399,3 +399,26 @@ https://docs.google.com/document/d/16R5WnGbbkv-mGk0fkZ0FgtLfmCTKfPzcqPFfrimcdAE/
 ### Figma presentation link: 
 
 https://vimeo.com/1027110168/ecb97a8799?share=copy
+
+# November 30 2024 Meeting
+### Members Present:
+* Andy Sun 40192040 (Note taker)
+* Fatoumata Binta Barry 40213443
+* Christa Abou Arraje 40226631
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Inas Fawzi 40208675
+* Flora Avakian 40158192
+* Yousef Enein 40115494 
+* Megan Coscia 40214186
+### Notes:
+* Presented the ERD to the whole team, assigned tasks/user stories for iteration 6 (Dec 29). 
+### Action Items:
+* Database Tables Creation, Data Cleaning and Migration: Inas, Fatou, Flora, Sarah
+* Authentication, Log In, Log Out, Password Reset and Modification: Andy
+* Add, Edit, Delete Users: Suha, Megan
+* Displaying the Inventory (items, quantity levels, etc): Yousef, James, Nour
+* Dashboard Frontend: Fatou, Christa
+* KPI Metric Graphs: Sarah, Flora
+* General Frontend Setup (navbar, footer, anything that shows in all pages..): Christa
+* Picklist Related Frontend Static Pages (TBD): Megan, Andy 
