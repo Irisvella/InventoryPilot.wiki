@@ -458,16 +458,16 @@ https://vimeo.com/1027110168/ecb97a8799?share=copy
 * KPI Metric Graphs: Sarah, Flora
 * Picklist Related Frontend Static Pages (TBD): Megan, Andy 
 
-#October 9th 2024 Meeting
+# October 9th 2024 Meeting
 ### Members Present:
 
-*Andy Sun 40192040
-*Nour Hassoun 40233077 
-*Suha Abu Bakr 40120785
-*Inas Fawzi 40208675
-*Yousef Enein 40115494
-*Megan Coscia 40214186
-*Flora Avakian 40158192
+* Andy Sun 40192040
+* Nour Hassoun 40233077 
+* Suha Abu Bakr 40120785
+* Inas Fawzi 40208675
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
 ### Note taker: Nour
 
 ### Absent:
@@ -475,7 +475,7 @@ https://vimeo.com/1027110168/ecb97a8799?share=copy
 * Christa Abou Arraje 40226631
 * Sarah Abellard 40184667
 
-###Notes:
+### Notes:
 
 Updated each other on the progress made on backend and frontend. 
 ###Action Items:
