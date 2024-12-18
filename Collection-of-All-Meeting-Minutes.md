@@ -477,7 +477,14 @@ https://vimeo.com/1027110168/ecb97a8799?share=copy
 
 ### Notes:
 
-Updated each other on the progress made on backend and frontend. 
-###Action Items:
+Discussed progress in database implementation, dashboard and KPI metric selection for the next iteration.
 
-Clear distribution of documentation tasks for each team member
+### Action Items:
+
+Continuation:
+* Database Tables Creation, Data Cleaning and Migration: Inas, Fatou, Flora, Sarah
+* Add, Edit, Delete Users: Suha, Megan
+* Displaying the Inventory (items, quantity levels, etc): Yousef, James, Nour
+* Dashboard Frontend: Fatou, Christa
+* KPI Metric Graphs: Sarah, Flora
+* Picklist Related Frontend Static Pages (TBD): Megan, Andy 
