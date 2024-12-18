@@ -440,3 +440,21 @@ https://vimeo.com/1027110168/ecb97a8799?share=copy
 * KPI Metric Graphs: Sarah, Flora
 * General Frontend Setup (navbar, footer, anything that shows in all pages..): Christa
 * Picklist Related Frontend Static Pages (TBD): Megan, Andy 
+
+# Tuesday December 17th 2024 Meeting
+### Members Present:
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* Inas Fawzi 40208675
+* Flora Avakian 40158192
+
+### Notes:
+* Discussed progress in database implementation, dashboard and kpi metric selection for the next iteration. Looked at the general front end implementation progress.
+### Action Items:
+* Database Tables Creation, Data Cleaning and Migration: Inas, Fatou, Flora, Sarah
+* Add, Edit, Delete Users: Suha, Megan
+* Displaying the Inventory (items, quantity levels, etc): Yousef, James, Nour
+* Dashboard Frontend: Fatou, Christa
+* KPI Metric Graphs: Sarah, Flora
+* Picklist Related Frontend Static Pages (TBD): Megan, Andy 
+
