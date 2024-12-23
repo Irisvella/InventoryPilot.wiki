@@ -1,6 +1,4 @@
-# User Personas
-
-## Introduction
+## Personas
 
 In order to better understand the roles and needs of our key stakeholders and end users, we have developed detailed user personas. These personas represent the typical individuals who interact with our system, whether it’s in warehouse management, order picking, quality assurance, or IT administration.
 
