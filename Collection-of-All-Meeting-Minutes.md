@@ -488,3 +488,24 @@ Continuation:
 * Dashboard Frontend: Fatou, Christa
 * KPI Metric Graphs: Sarah, Flora
 * Picklist Related Frontend Static Pages (TBD): Megan, Andy 
+
+
+# Tuesday December 23th 2024 Meeting
+### Members Present:
+* Andy Sun 40192040
+* Nour Hassoun 40233077 
+* Suha Abu Bakr 40120785
+* Inas Fawzi 40208675
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
+* James Bitharas 26637175 
+
+### Notes:
+* Progress report on features. Talked about documentation work for wiki and end of iteration. 
+
+### Action Items:
+* Wiki update: Inas, Fatou, Sarah, Flora, Andy 
+* Implementing Logging: Megan 
+* Iteration 7 planning: Andy and Suha 
+* Iteration 7 issues: Inas and Fatou 
