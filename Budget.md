@@ -1,3 +1,4 @@
+We have attempted to estimate the annual cost to our stakeholder of using our webapp. The factors considered are listed in tables below.
 ## Options For Hosting and Computing:
 | Hosting Service | Cost |
 | ------------- | ------------- |
