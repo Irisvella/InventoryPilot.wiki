@@ -1,3 +1,9 @@
+## Project Expenses
+To date (December 24th 2024), we have managed to avoid incurring any expenses while working on this project.
+
+## Budget
+Our stakeholder has mentioned they are more than willing to invest funds into our project and when asked for a specific number said we simply should not worry. So at the moment the budge is vague.
+
 We have attempted to estimate the annual cost to our stakeholder of using our webapp. The factors considered are listed in tables below.
 ## Options For Hosting and Computing:
 | Hosting Service | Cost |
