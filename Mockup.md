@@ -1,0 +1,1 @@
+This page contains the link to the figma design of our web application 
