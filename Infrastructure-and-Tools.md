@@ -5,21 +5,23 @@ The *Infrastructure and Tools* section covers the technology, frameworks, and to
 
 ## Programming Languages & Frameworks
 
-### Backend
+## Backend
 - **Language:** Python  
-  - **Why:** Python was chosen for its clean syntax and wide range of libraries that align well with our project’s need for rapid development and straightforward integration with web frameworks.
+  - **Why:** Python was chosen for its clean syntax, extensive library ecosystem, and seamless integration with web frameworks, aligning with our need for rapid development. Additionally, its flexibility simplifies incorporating AI features, and most of the team already has confidence and experience in using it.
 - **Framework:** Django (with Django REST Framework for APIs)  
-  - **Why:** Django is robust, scalable, and comes with built-in ORM and security features. DRF makes API development more straightforward with serializers, viewsets, and automatic documentation.
+  - **Why:** Django’s scalability and built-in ORM/security features give us a solid foundation. Coupled with Django REST Framework’s serializers, viewsets, and automated documentation, it streamlines API development and ensures maintainable, secure endpoints.
 - **Database:** PostgreSQL  
   - **Why:** PostgreSQL is the backbone of our data storage due to its robustness in handling complex queries and its compatibility with Django’s ORM. For our project, which involves structured data and potentially high query loads, PostgreSQL ensures reliability and performance. Its support for JSON fields also gives us flexibility for storing semi-structured data if needed.
 - **Testing:** Django’s built-in test framework  
   - **Why:** It provides comprehensive support for unit and integration tests, especially for database-related logic.
 
-### Frontend
+## Frontend
 - **Language:** JavaScript and TypeScript  
   - **Why:** JavaScript is essential for frontend work, and TypeScript reduces runtime errors by adding type safety.
-- **Framework/Library:** React.js  
+- **Framework:** React.js  
   - **Why:** React is the core of our frontend development due to its flexibility and component-based architecture. It allows us to build reusable and dynamic UI components, making it well-suited for handling the data flow between our backend and the user interface.
+- **Library**: Axios
+  - **Why:** Axios is a widely used HTTP client library. It is streamling communication between the React frontend and the Django backend and facilitating data retrieval and interaction.
 - **Styling:** Tailwind CSS  
   - **Why:** Tailwind CSS speeds up the design process with its utility-first approach, ensuring our interface is clean, responsive, and visually consistent across all devices.
 - **Testing:** Jest  
@@ -66,7 +68,15 @@ The *Infrastructure and Tools* section covers the technology, frameworks, and to
   - **Why:** Discord allows real-time communication and quick updates, which is great for collaboration.
 
 
-## Infrastructure
+## code quality 
+
+- **Tool:** SonarQube
+  - **Why:** SonarQube is our continuous inspection tool for code quality and security. It performs static analysis on the Django backend and React frontend, enforcing coding standards, identifying bugs, and maintaining security compliance across the project.
+
+
+
+
+
 
 
 
