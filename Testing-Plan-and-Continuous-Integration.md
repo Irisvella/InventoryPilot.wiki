@@ -4,7 +4,7 @@
 To ensure the system continues to work as intended between changes, the following testing strategy will be implemented: 
 
 ### Unit Tests
-Unit tests will be performed to ensure individual components render and behave correctly such as displaying the correct data and returning the right data. Django's built-in testing framework will be used for the backend, and Jest will be used for the frontend. Everyone is in charge of writing tests for the features they implement. 
+Unit tests will be performed to ensure individual components render and behave correctly such as displaying the correct data and returning the right data. **Django's built-in testing framework** will be used for the backend, and **Jest** will be used for the frontend. Everyone is in charge of writing tests for the features they implement. 
 
 ### Integration Tests
 Integration tests will be written to ensure different modules interact as intended. These tests will involve frontend-backend communication and communication between different modules. Everyone in in charge of writing tests for the components they implement. 
