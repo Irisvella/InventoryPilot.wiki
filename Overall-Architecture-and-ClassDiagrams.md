@@ -1,4 +1,4 @@
-# Overall Architecture and Class Diagrams
+
 
 ## Overall Architecture Design:
 The diagram illustrates the structure of the system, breaking it into key components and detailing their interactions to ensure smooth functionality.
