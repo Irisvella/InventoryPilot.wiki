@@ -1,4 +1,35 @@
-Overall Architecture and Class Diagrams
+# Overall Architecture and Class Diagrams
+
+## Overall Architecture Design:
+The diagram illustrates the structure of the system, breaking it into key components and detailing their interactions to ensure smooth functionality.
+
+### Key Element:
+Client:
+* The user-facing layer, consisting of browser or mobile app interfaces.
+* Handles user interactions such as requests for data or actions like form submissions.
+* Secure communication is facilitated via HTTPS.
+
+Frontend (React):
+* Developed with React and javascript , styled using TailwindCSS.
+* Acts as the intermediary between the user and the backend through REST API calls.
+* Used Axios for streamlined error management and configuration of HTTP requests.
+
+Backend (Django REST Framework):
+* Business logic using Django and the Django REST Framework.
+* Manages API requests, validates data, and interacts with the database via Django ORM.
+* Additional responsibilities include user authentication, logging, and managing external service integrations.
+
+Database Layer:
+* Built on PostgreSQL and hosted on Supabase.
+* Ensures secure data storage, real-time updates, and provides mechanisms for data backup and recovery.
+
+### Data Flow:
+* Users interact with the Client to send requests or retrieve information.
+* The Frontend forwards these requests to the Backend via API calls.
+* The Backend processes these requests, interacts with the Database, and responds with the required data.
+
+![architecture diagram drawio](https://github.com/user-attachments/assets/735eb33d-9f8a-4baf-8531-708632e2f355)
+
 
 ## ERD Diagram
 latest update: December 28th 2024
