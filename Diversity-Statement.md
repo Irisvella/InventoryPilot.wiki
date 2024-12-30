@@ -1,5 +1,7 @@
 Diversity is essential to innovation, especially in the field of software development. Technology shapes our daily lives, and when teams (such as ours) include individuals from varied backgrounds, perspectives, and experiences, we can design solutions that are more equitable and relevant for everyone. Our goal is to contribute to a tech culture where diversity is not only valued but actively nurtured. We believe inclusion fuels creativity and problem-solving.
 
-Creating an environment of diversity and inclusion amongst the members of our own team positively impacts how we build software, by reducing biases that may negatively impact how different users interact with our software.
+In the context of our capstone project, where we are developing an ERP system for a manufacturing company to streamline operations and improve efficiency, fostering diversity allows us to approach challenges from different angles. By incorporating diverse perspectives, we can better anticipate the needs of a wide range of users, ensuring our solutions are both effective and inclusive.
 
-We will work to ensure that our projects are inclusive and accessible to a diverse range of users. We will work continuously to foster a team culture where every team member feels respected and empowered.
+Creating an environment of diversity and inclusion amongst the members of our own team positively impacts how we build software, by reducing biases that may negatively impact how different users interact with our software. As we develop this system, we will be mindful of creating solutions that work for all users, ensuring accessibility and usability are prioritized.
+
+We will work to ensure that our projects are inclusive and accessible to a diverse range of users. We will work continuously to foster a team culture where every team member feels respected and empowered, knowing that our collective success depends on the strength of our diversity.
