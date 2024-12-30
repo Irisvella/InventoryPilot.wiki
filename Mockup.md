@@ -2,7 +2,7 @@ To ensure more uniform design and to ensure that time spent on developing the fr
 
 The following is a demo of the Figma as of Iteration 6:
 
-https://github.com/user-attachments/assets/b472ef45-ab07-45b9-a903-0cd896392076
+https://github.com/user-attachments/assets/8e787ca4-29a7-41cd-98da-e5d2291bbf94
 
 The Figma will be added to in the next iteration with designs of the features that have been scheduled already.
 
