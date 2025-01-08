@@ -458,7 +458,7 @@ https://vimeo.com/1027110168/ecb97a8799?share=copy
 * KPI Metric Graphs: Sarah, Flora
 * Picklist Related Frontend Static Pages (TBD): Megan, Andy 
 
-# October 9th 2024 Meeting
+# Monday December 23rd 2024 Meeting
 ### Members Present:
 
 * Andy Sun 40192040
@@ -490,7 +490,7 @@ Continuation:
 * Picklist Related Frontend Static Pages (TBD): Megan, Andy 
 
 
-# Tuesday December 23th 2024 Meeting
+# Monday December 30th 2024 Meeting
 ### Members Present:
 * Andy Sun 40192040
 * Nour Hassoun 40233077 
