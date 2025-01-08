@@ -509,3 +509,27 @@ Continuation:
 * Implementing Logging: Megan 
 * Iteration 7 planning: Andy and Suha 
 * Iteration 7 issues: Inas and Fatou 
+
+# January 8th 2025 Meeting
+### Members Present:
+* Andy Sun 40192040
+* Nour Hassoun 40233077 
+* Inas Fawzi 40208675
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* James Bitharas 26637175 
+
+### Note taker: Inas Fawzi
+
+### Absent:
+* Suha Abu Bakr 40120785
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
+* Christa Abou Arraje 40226631
+
+### Notes
+* reviewing the progress of the current iteration which is due on the 12th
+* looking over release 1 grading scheme and the GitHub wiki guidelines to check over our repo another time to see if we still are missing anything
+* talking about potential questions to ask Professor Rigby during our meeting with him on the 9th
+* discussing what we need to talk about and clarify with our stakeholder during the online meeting with have scheduled with them on the 10th, and what we have ready to demo for them
