@@ -545,3 +545,5 @@ Continuation:
 > * We need ot release our webapp as soon as possible to collect daata from our users and iterate our feature and improve it from their feedback 
 > * We need to pick a metric and assess if that our app is actually improving 
  something 
+> * Ask about societal risks  
+> * INV-3, Conducting experiments and gathering data; logging structure and user stories, what are we supposed to discuss? 
