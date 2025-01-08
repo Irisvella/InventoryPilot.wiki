@@ -533,3 +533,15 @@ Continuation:
 * looking over release 1 grading scheme and the GitHub wiki guidelines to check over our repo another time to see if we still are missing anything
 * talking about potential questions to ask Professor Rigby during our meeting with him on the 9th
 * discussing what we need to talk about and clarify with our stakeholder during the online meeting with have scheduled with them on the 10th, and what we have ready to demo for them
+> **Questions For Rigby**
+> *Testing , we started using Jest . 
+> *Testing both front-end and backend – units test , integration test ? 
+> *ADD TOP 5 FILEs in the read me ! 
+> *Write down and explain our strategy for testing on wiki 
+> always separating the testing issue from the feature it is related so that it become an issue on itself and reference it when committing  
+> *Story has demo steps 
+> *Stakeholder needs to sign off after each iteration – you demo them what you did 
+> *Having an actual estimation of time to accomplish our tasks 
+> *We need ot release our webapp as soon as possible to collect daata from our users and iterate our feature and improve it from their feedback 
+> *We need to pick a metric and assess if that our app is actually improving 
+> something 
