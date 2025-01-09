@@ -32,7 +32,7 @@ Database Layer:
 
 ## Domain Model Diagram
 latest update: January 9th 2025
-![final_hq](https://github.com/user-attachments/assets/30114194-11bb-4621-aa20-0bc06ed1f3fa)
+![final_hq_hq](https://github.com/user-attachments/assets/7407db5f-54f9-4c6f-917d-2c11f985f0d8)
 
 ## ERD Diagram
 latest update: December 28th 2024
