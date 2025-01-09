@@ -30,7 +30,12 @@ Database Layer:
 
 ![architecture diagram drawio](https://github.com/user-attachments/assets/735eb33d-9f8a-4baf-8531-708632e2f355)
 
+## Class Diagram
+latest update: January 9th 2025
+![final_hq](https://github.com/user-attachments/assets/30114194-11bb-4621-aa20-0bc06ed1f3fa)
 
 ## ERD Diagram
 latest update: December 28th 2024
 ![Warehouse ERD](https://github.com/user-attachments/assets/8d655314-7b6b-473c-8979-f9c93b96f35b)
+
+
