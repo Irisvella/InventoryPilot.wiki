@@ -192,3 +192,19 @@ We were given a tour of one of their factories, and explained how their process 
 In person at CSF factory 429 Rue des Industries, Repentigny, J5Z 4Y8
 ## Videos, Images, Notes:
 [Drive Link](https://drive.google.com/drive/folders/1-Cv7AoNt0-jgyvdD8TyHUthFQiHIw125?usp=sharing)
+
+#January 10th 2025
+## Members Present
+* Inas Fawzi 40208675
+* Yousef Enein 40115494
+* Andy Sun 40192040
+* Sarah Abellard 40184667
+## Location
+Zoom
+## Meeting Minutes
+* Look into implementing barcode scanning for the inventory
+* Change order in inventory table- warehouse number, sku, location, quantity
+* Keep out of stock items in inventory picklist and highlight as pending manufacturing
+* Use the OR report to implement the labels for inventory picklist
+* Meeting next week  between mon-wed for the labels and new files we get
+* waiting on stakeholder to give us order data in the form when it comes in either as json or otherwise
