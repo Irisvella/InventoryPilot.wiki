@@ -193,7 +193,7 @@ In person at CSF factory 429 Rue des Industries, Repentigny, J5Z 4Y8
 ## Videos, Images, Notes:
 [Drive Link](https://drive.google.com/drive/folders/1-Cv7AoNt0-jgyvdD8TyHUthFQiHIw125?usp=sharing)
 
-#January 10th 2025
+# January 10th 2025
 ## Members Present
 * Inas Fawzi 40208675
 * Yousef Enein 40115494
