@@ -1,6 +1,7 @@
 
 
 ## Overall Architecture Design:
+latest update: January 12th 2025
 The diagram illustrates the structure of the system, breaking it into key components and detailing their interactions to ensure smooth functionality.
 
 ### Key Element:
@@ -28,7 +29,7 @@ Database Layer:
 * The Frontend forwards these requests to the Backend via API calls.
 * The Backend processes these requests, interacts with the Database, and responds with the required data.
 
-![architecture diagram drawio](https://github.com/user-attachments/assets/735eb33d-9f8a-4baf-8531-708632e2f355)
+![Arch Diag (1)](https://github.com/user-attachments/assets/00e95157-cbd3-466b-95a4-2e6d1d9662f0)
 
 ## Domain Model Diagram
 latest update: January 9th 2025
