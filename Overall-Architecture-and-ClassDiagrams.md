@@ -25,9 +25,12 @@ Database Layer:
 * Ensures secure data storage, real-time updates, and provides mechanisms for data backup and recovery.
 
 ### Data Flow:
-* Users interact with the Client to send requests or retrieve information.
-* The Frontend forwards these requests to the Backend via API calls.
-* The Backend processes these requests, interacts with the Database, and responds with the required data.
+* Users visit any of the website's URLs using their device (computer, tablet, mobile, etc.)
+* The frontend (Reactjs + other libraries), which is run on nodejs, manages the routing and to the dynamic html pages.
+* When necessary, The frontend forwards requests to the backend using the Django REST framework. This happens when the frontend requires dynamic information or services provided by the backend such as login and database access.
+* The Django backend contains views, models, and templates to provide services to clients. <ins>**Note:**</ins> our application does not use Django templates because the html files are served by Reactjs.
+* The backend fetches from and writes data to the PostgreSQL database hosted on Supabase.
+
 
 ![Arch Diag (1)](https://github.com/user-attachments/assets/00e95157-cbd3-466b-95a4-2e6d1d9662f0)
 
