@@ -39,7 +39,8 @@ latest update: January 9th 2025
 ![final_hq_hq](https://github.com/user-attachments/assets/7407db5f-54f9-4c6f-917d-2c11f985f0d8)
 
 ## ERD Diagram
-latest update: December 28th 2024
-![Warehouse ERD](https://github.com/user-attachments/assets/8d655314-7b6b-473c-8979-f9c93b96f35b)
+latest update: January 14th 2025
+![Warehouse ERD (1)](https://github.com/user-attachments/assets/ecdbb3de-c235-4f58-b3e6-c15258983113)
+
 
 
