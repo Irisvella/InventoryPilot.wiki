@@ -74,3 +74,18 @@ At any point in time (after production, or after paint), an error can be reporte
 3- If the error has been fixed, the user clicks on "error fixed" and the status goes from "Error" to "In Progress". 
 
 4- Final QA is the last revision to make sure everything went well. It is automatically checked when the status is "completed". The checkbox is disabled if the status is not "completed", as we can see in row 3. 
+
+## Component Reusability  
+
+![2-e72560e0](https://github.com/user-attachments/assets/8758e8f8-c9e7-48d6-ab21-8c99b3e60c39)
+![1-e72560e0](https://github.com/user-attachments/assets/089b610c-68c4-4c40-9bf7-a42a46b80265)
+
+These 2 pictures are from 2 different pages in our website. we want all pages to be homogenous, and the best way to do that is to smartly reuse components, such as a the Table component in that case, as well as the search bar, etc. 
+
+Some benefits of component reusability: 
+
+* we save time and effort, which allows us to focus on creating new features or focusing on something with a higher priority. 
+* Reusing components ensures uniform functionality and design across different pages, leading to a more cohesive user experience.
+* It's easier to scale the system later on. 
+* The code is neater since there is no duplication. 
+* The system is more reliable since the component would be thoroughly tested and refined. 
