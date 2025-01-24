@@ -1,4 +1,4 @@
-🌐 How We Plan to Make Our System Performant and Scalable
+## 🌐 How We Plan to Make Our System Performant and Scalable
 To handle increased demand and ensure efficient growth, our system combines Django REST Framework for the backend, React with TypeScript for the frontend, and Supabase with PostgreSQL for data management. We chose this architecture in order to prioritize scalability, performance, and user experience through a well-rounded and carefully structured approach.
 
 ## 1.🧩 Backend Architecture and Database Optimization
@@ -16,5 +16,6 @@ PostgreSQL, in combination with Supabase, ensures the database is prepared to ha
 ## 5.☁️ State Management and Caching
 State management is handled effectively using React's built-in hooks and the context API. This provides a reliable method for managing application state. The need for repeated API calls is reduced  since frequently accessed data is persisted in local storage. Supabase's caching capabilities complement this setup, which helps us optimize backend queries and ensuring low-latency responses.
 
-##
+***
+
 This carefully designed system ensures optimal performance through backend efficiency, frontend responsiveness, and seamless data flow. By leveraging Django REST Framework, React, TypeScript, Supabase, and PostgreSQL, our architecture is prepared to scale effortlessly while maintaining a high level of user experience and system reliability.
