@@ -17,8 +17,8 @@ Communication between the frontend and backend is streamlined using RESTful API 
 ## 4.🗄️ Database Scalability
 PostgreSQL, in combination with Supabase, ensures the database is prepared to handle growing demands. Native partitioning and strategic indexing enable efficient data management and retrieval. Also, connection pooling ensures that the system can handle high traffic without resource contention, while Supabase's scalable architecture allows for smooth expansion as the system evolves.
 
-## 5.☁️ State Management and Caching
-State management is handled effectively using React's built-in hooks and the context API. This provides a reliable method for managing application state. The need for repeated API calls is reduced  since frequently accessed data is persisted in local storage. Supabase's caching capabilities complement this setup, which helps us optimize backend queries and ensuring low-latency responses.
+## 5.☁️ Monitoring and system logs
+
 
 ***
 
