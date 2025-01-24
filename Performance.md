@@ -9,7 +9,7 @@ Our backend uses Django REST Framework to provide a robust and efficient API lay
 ## 2. :atom: Frontend Performance with React and TRypeScript
 The frontend, developed with React and enhanced by TypeScript, delivers a responsive and scalable interface. TypeScript ensures code reliability through static typing and early detection of potential issues. We use Tailwind CSS for lightweight and efficient styling. By using techniques like code splitting and lazy loading, the initial load times are improved by serving only the necessary components. Furthermore, proper lifecycle management in React prevents unnecessary re-renders, contributing to smooth user interactions and an optimized overall experience.
 
-## 3.📊API and Data Flow Optimization
+## 3.📊 API and Data Flow Optimization
 Communication between the frontend and backend is streamlined using RESTful API principles. Supabase enhances this interaction with built-in caching and real-time subscriptions, ensuring efficient data flow and reducing the burden on the server. By carefully designing HTTP requests to minimize redundancies, our system maintains high responsiveness and efficient data transfer, even during peak demand.
 
 ## 4.🗄️ Database Scalability
