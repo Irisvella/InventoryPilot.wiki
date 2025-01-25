@@ -18,8 +18,7 @@ Communication between the frontend and backend is streamlined using RESTful API 
 PostgreSQL, in combination with Supabase, ensures the database is prepared to handle growing demands. Native partitioning and strategic indexing enable efficient data management and retrieval. Also, connection pooling ensures that the system can handle high traffic without resource contention, while Supabase's scalable architecture allows for smooth expansion as the system evolves.
 
 ## 5. Monitoring and System Logs
-To enhance system performance and reliability, we plan to implement robust monitoring and logging. Tools like Prometheus and Grafana can provide real-time insights into resource usage and traffic patterns. By using such tools, we could detect and address bottlenecks proactively. For comprehensive log management, we plan to adopt centralized logging solutions, such as the ELK stack (Elasticsearch, Logstash, Kibana) or Supabase’s built-in logging capabilities. With this setup, we will have the ability to trace issues efficiently and enhance our debugging processes. Integrating monitoring and system logs into our strategy will ensure scalability and reliability as the system grows.
-
+To enhance system performance and security, we will continue to implement robust logging and monitoring practices. For error logging, Django's logging framework will be used to track critical events, such as failed login attempts, invalid token usage, and other security-related incidents. We will also continue integrating monitoring tools, such as Sentry, to provide real-time tracking of system performance and detect suspicious activities. These practices will ensure proactive issue resolution, maintaining the system's reliability, scalability, and security as it evolves.
 
 ***
 
