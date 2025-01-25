@@ -1,4 +1,4 @@
-# Welcome to the InventoryPilot wiki!
+# Welcome to the InventoryPilot Wiki!
 
 ### Table of Contents
 
