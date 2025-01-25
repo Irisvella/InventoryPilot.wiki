@@ -14,10 +14,10 @@ State management is seamlessly integrated into the frontend using React’s hook
 ## 3. API and Data Flow Optimization
 Communication between the frontend and backend is streamlined using RESTful API principles. Supabase enhances this interaction with built-in caching and real-time subscriptions, ensuring efficient data flow and reducing the burden on the server. By carefully designing HTTP requests to minimize redundancies, our system maintains high responsiveness and efficient data transfer, even during peak demand.
 
-## 4.🗄️ Database Scalability
+## 4. Database Scalability
 PostgreSQL, in combination with Supabase, ensures the database is prepared to handle growing demands. Native partitioning and strategic indexing enable efficient data management and retrieval. Also, connection pooling ensures that the system can handle high traffic without resource contention, while Supabase's scalable architecture allows for smooth expansion as the system evolves.
 
-## 5.☁️ Monitoring and system logs
+## 5. Monitoring and system logs
 
 
 ***
