@@ -36,6 +36,11 @@ Database Layer:
 
 ## Domain Model Diagram
 latest update: January 9th 2025
+The domain model diagram represents the concepts/entities in our system and the relationships between them. It defines how we should model our system using code by defining attributes for entities, multiplicities in relationships, access authorization and part-whole relationships. Among other entities, our system tracks Users, Orders, Inventory, and Picklists (Inventory and Manufacturing). Some of the most important features of the diagram are described below.
+* **Order_Parts**: This association class relates orders to the parts contained in them.
+* **User**: This class defines the superclass for users of our system, this class is then extended to include Admin, Manager, Staff, and QA user types.
+* **Orders, Inventory, and Reports**: These classes serve as catalogs or aggregates for their relevant concept. This model the persistent nature of data in our system.
+
 ![final_hq_hq](https://github.com/user-attachments/assets/7407db5f-54f9-4c6f-917d-2c11f985f0d8)
 
 ## ERD Diagram
