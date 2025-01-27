@@ -36,5 +36,6 @@ Our deployment plan ensures structured, incremental releases to refine the appli
 
 
 ### Deployment Diagram 
+![image](https://github.com/user-attachments/assets/8cc29e5d-bfad-470c-9a01-c13cc9023e11)
 
 
