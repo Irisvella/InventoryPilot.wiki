@@ -547,3 +547,30 @@ Continuation:
  something 
 > * Ask about societal risks  
 > * INV-3, Conducting experiments and gathering data; logging structure and user stories, what are we supposed to discuss? 
+
+---------------
+# February 9th 2025 Meeting
+### Members Present:
+* Andy Sun 40192040
+* Nour Hassoun 40233077 
+* Inas Fawzi 40208675
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
+* Christa Abou Arraje 40226631
+
+
+### Note taker: Suha Abubakr
+
+### Absent:
+* James Bitharas 26637175 
+
+### Notes
+* Went over iteration 9 issues to close any relevant issues and move others to iteration 10
+* looking over a document Louis sent us with feedback and improvements he would like to see.
+* Assessed feasibility of Louis' requests.
+
+
