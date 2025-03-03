@@ -573,4 +573,39 @@ Continuation:
 * looking over a document Louis sent us with feedback and improvements he would like to see.
 * Assessed feasibility of Louis' requests.
 
+# March 2nd 2025 Meeting
+### Members Present
+* Andy Sun 40192040
+* Inas Fawzi 40208675
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
 
+### Note taker: Megan Coscia
+
+### Absent
+* James Bitharas 26637175 
+* Nour Hassoun 40233077 
+* Christa Abou Arraje 40226631
+
+### Upcoming meetings
+* Tues March 4 at 8:45am: Meeting with Peter Rigby - discuss feedback and steps after finishing first version of features
+* Thurs March 6 at 3:00pm: Meeting with stakeholder (Louis) - go over new features and discuss project details
+
+### Notes
+* We discussed the release 2 feedback from the grading scheme. The main points were:
+  * Code (as expected) -> Some backend settings need to be changed (Andy volunteered to take this on)
+  * Security -> lacking, more attention needed 
+  * Testing -> linter needs to be added
+  * Final release -> entire project is being rechecked so we need to review previous features
+* We went over overall progress of each member for Iteration 11
+  * Should be able to wrap up features and start product improvement next iteration
+
+### Action Items
+- [ ] Reconfiguration of backend settings: Andy
+- [ ] Look into frameworks and user stories to improve overall security on website: Andy and Megan
+- [ ] Add missing meeting minutes to wiki
+- [ ] Finish developing features: Everyone!
