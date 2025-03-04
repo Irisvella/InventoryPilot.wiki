@@ -548,6 +548,30 @@ Continuation:
 > * Ask about societal risks  
 > * INV-3, Conducting experiments and gathering data; logging structure and user stories, what are we supposed to discuss? 
 
+
+# January 26th 2025 Meeting
+### Members Present:
+* Andy Sun 40192040
+* Christa About Arraje 40226631
+* James Bitharas 26637175
+* Megan Coscia 40214186
+* Nour Hassoun 40233077
+* Sarah Abellard 40184667
+* Fatoumata Binta Barry 40213443
+* Suha Abu Bakr 40120785
+* Flora Avakian 40158192
+* Inas Fawzi 40208675
+* Yousef Enein 40115494
+
+### Note Taker: James Bitharas
+
+### Notes:
+* Got feedback from previous meeting with Louis but didn't test the app
+* Discussed creating issues based on the feedback
+* Finishing up video presentation for Release 2/iteration 8
+* Reviewed grading criteria for Release 2
+* Assigned issues for iteration 9
+
 ---------------
 # February 9th 2025 Meeting
 ### Members Present:
@@ -572,6 +596,26 @@ Continuation:
 * Went over iteration 9 issues to close any relevant issues and move others to iteration 10
 * looking over a document Louis sent us with feedback and improvements he would like to see.
 * Assessed feasibility of Louis' requests.
+
+# February 23rd 2025 Meeting
+### Members Present:
+* Andy Sun 40192040
+* Nour Hassoun 40233077
+* Inas Fawzi 40208675
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
+* Christa Abou Arraje 40226631
+* James Bitharas 26637175
+
+### Note Taker: James Bitharas
+
+### Notes:
+* Went over iteration 10 and discussed what was needed for iteration 11
+* Planned to meet in person to work on remaining issues
 
 # March 2nd 2025 Meeting
 ### Members Present
