@@ -632,7 +632,6 @@ Continuation:
 
 ### Absent
 * James Bitharas 26637175 
-* Nour Hassoun 40233077 
 * Christa Abou Arraje 40226631
 
 ### Upcoming meetings
