@@ -627,6 +627,7 @@ Continuation:
 * Yousef Enein 40115494
 * Megan Coscia 40214186
 * Flora Avakian 40158192
+* Nour Hassoun 40233077
 
 ### Note taker: Megan Coscia
 
