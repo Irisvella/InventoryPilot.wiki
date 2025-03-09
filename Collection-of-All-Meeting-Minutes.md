@@ -693,6 +693,9 @@ Continuation:
 ### Absent
 * Nour Hassoun 40233077
 
+### Upcoming meetings
+* Mon March 17 at 5:30pm: Meeting with team to design poster
+
 ### Notes
 * We gave updates regarding each person's progress on their tasks (will be written in iteration release)
 * We proposed an in person meeting to create the poster together
