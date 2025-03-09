@@ -653,3 +653,54 @@ Continuation:
 - [ ] Look into frameworks and user stories to improve overall security on website: Andy and Megan
 - [ ] Add missing meeting minutes to wiki
 - [ ] Finish developing features: Everyone!
+
+
+
+# February 23rd 2025 Meeting
+### Members Present:
+* Andy Sun 40192040
+* Nour Hassoun 40233077
+* Inas Fawzi 40208675
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
+* Christa Abou Arraje 40226631
+* James Bitharas 26637175
+
+### Note Taker: James Bitharas
+
+### Notes:
+* Went over iteration 10 and discussed what was needed for iteration 11
+* Planned to meet in person to work on remaining issues
+
+# March 2nd 2025 Meeting
+### Members Present
+* Andy Sun 40192040
+* Inas Fawzi 40208675
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* Suha Abu Bakr 40120785
+* Yousef Enein 40115494
+* Megan Coscia 40214186
+* Flora Avakian 40158192
+* James Bitharas 26637175 
+
+### Note taker: Suha Abubakr
+
+### Absent
+* Nour Hassoun 40233077
+
+### Upcoming meetings
+* Tues March 4 at 8:45am: Meeting with Peter Rigby - discuss feedback and steps after finishing first version of features
+* Thurs March 6 at 3:00pm: Meeting with stakeholder (Louis) - go over new features and discuss project details
+
+### Notes
+* We gave updates regarding each person's progress on their tasks (will be written in iteration release)
+* We proposed an in person meeting to create the poster together
+
+### Action Items
+- [ ] Finish developing features: Everyone!
+- [ ] Fill when2meet to decide when to meet for poster
