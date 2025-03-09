@@ -693,10 +693,6 @@ Continuation:
 ### Absent
 * Nour Hassoun 40233077
 
-### Upcoming meetings
-* Tues March 4 at 8:45am: Meeting with Peter Rigby - discuss feedback and steps after finishing first version of features
-* Thurs March 6 at 3:00pm: Meeting with stakeholder (Louis) - go over new features and discuss project details
-
 ### Notes
 * We gave updates regarding each person's progress on their tasks (will be written in iteration release)
 * We proposed an in person meeting to create the poster together
