@@ -711,6 +711,8 @@ Continuation:
 * Suha Abu Bakr 40120785
 * Yousef Enein 40115494
 * James Bitharas 26637175 
+* Flora Avakian 40158192
+* Fatoumata Binta Barry 40213443
 
 ### Note taker: Inas Fawzi
 
