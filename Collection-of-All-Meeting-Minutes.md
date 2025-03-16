@@ -703,3 +703,20 @@ Continuation:
 ### Action Items
 - [ ] Finish developing features: Everyone!
 - [ ] Fill when2meet to decide when to meet for poster
+
+# March 16th 2025 Meeting
+### Members Present
+* Andy Sun 40192040
+* Inas Fawzi 40208675
+* Suha Abu Bakr 40120785
+* Yousef Enein 40115494
+* James Bitharas 26637175 
+
+### Note taker: Inas Fawzi
+
+### Upcoming meetings
+* Mon March 17 at 5:30pm: Meeting with team to design poster and more
+
+### Notes
+* Look over open PRs and see what can be reviewed
+* Discussing potential new features requested by stakeholder, currently waiting on receiving documents with more details
