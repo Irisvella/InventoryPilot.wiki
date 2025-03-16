@@ -676,7 +676,7 @@ Continuation:
 * Went over iteration 10 and discussed what was needed for iteration 11
 * Planned to meet in person to work on remaining issues
 
-# March 9nd 2025 Meeting
+# March 9th 2025 Meeting
 ### Members Present
 * Andy Sun 40192040
 * Inas Fawzi 40208675
