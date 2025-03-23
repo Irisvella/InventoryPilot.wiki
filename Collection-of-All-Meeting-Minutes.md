@@ -700,3 +700,20 @@ Continuation:
 ### Notes
 * Look over open PRs and see what can be reviewed
 * Discussing potential new features requested by stakeholder, currently waiting on receiving documents with more details
+
+# March 23rd 2025 Meeting
+### Members Present
+* Andy Sun 40192040
+* Inas Fawzi 40208675
+* Suha Abu Bakr 40120785
+* James Bitharas 26637175 
+* Flora Avakian 40158192
+* Fatoumata Binta Barry 40213443
+* Megan Coscia 40214186
+
+### Note Taker: Inas Fawzi
+
+### Notes
+* worked on the poster for our in person presentation (finished it)
+* reviewed what everyone is working on
+* discussed how we will demo during in person presentation
