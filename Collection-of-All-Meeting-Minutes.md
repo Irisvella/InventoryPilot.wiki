@@ -728,6 +728,11 @@ Continuation:
 * Yousef Enein 40115494
 * Christa Abou Arraje 40226631
 
-### Note Taker: Inas Fawzi
+### Note Taker: Nour Hassoun
 
 ### Notes
+* organized our time for the demo + poster day 
+* discussed what issues we can close and what we will include in our demo 
+
+### Upcoming meetings
+* Mon April 1st at 5:30pm: Meeting with team to design poster day and demo
