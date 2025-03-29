@@ -691,7 +691,7 @@ Continuation:
 * James Bitharas 26637175 
 * Flora Avakian 40158192
 * Fatoumata Binta Barry 40213443
-* Nour Hassoun 40233077
+
 
 ### Note taker: Inas Fawzi
 
