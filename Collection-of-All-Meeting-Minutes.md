@@ -710,6 +710,7 @@ Continuation:
 * Flora Avakian 40158192
 * Fatoumata Binta Barry 40213443
 * Megan Coscia 40214186
+* Nour Hassoun 40233077
 
 ### Note Taker: Inas Fawzi
 
@@ -717,3 +718,7 @@ Continuation:
 * worked on the poster for our in person presentation (finished it)
 * reviewed what everyone is working on
 * discussed how we will demo during in person presentation
+
+# March 29th 2025 Meeting
+### Members Present
+* Andy Sun 40192040
