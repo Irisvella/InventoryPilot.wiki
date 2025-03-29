@@ -691,6 +691,7 @@ Continuation:
 * James Bitharas 26637175 
 * Flora Avakian 40158192
 * Fatoumata Binta Barry 40213443
+* Nour Hassoun 40233077
 
 ### Note taker: Inas Fawzi
 
@@ -722,3 +723,11 @@ Continuation:
 # March 29th 2025 Meeting
 ### Members Present
 * Andy Sun 40192040
+* Nour Hassoun 40233077
+* Megan Coscia 40214186
+* Yousef Enein 40115494
+* Christa Abou Arraje 40226631
+
+### Note Taker: Inas Fawzi
+
+### Notes
