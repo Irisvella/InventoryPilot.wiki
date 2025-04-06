@@ -736,3 +736,18 @@ Continuation:
 
 ### Upcoming meetings
 * Mon April 1st at 5:30pm: Meeting with team to design poster day and demo
+
+# April 6th 2025 Meeting
+### Members Present
+* Andy Sun 40192040
+* Nour Hassoun 40233077
+* Yousef Enein 40115494
+* Fatoumata Binta Barry 40213443
+* Sarah Abellard 40184667
+* Inas Fawzi 40208675
+
+### Note Taker: Nour Hassoun
+
+### Notes
+* Divided tasks for final release presentation 
+* Discussed what issues we can close and what branches we can delete 
