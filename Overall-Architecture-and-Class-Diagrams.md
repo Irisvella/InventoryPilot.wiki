@@ -1,10 +1,8 @@
-
-
-## Overall Architecture Design:
-latest update: January 12th 2025
+## Architectural Diagram
+⏰ latest update: January 12th 2025 <br>
 The diagram illustrates the structure of the system, breaking it into key components and detailing their interactions to ensure smooth functionality.
 
-### Key Element:
+### Key elements:
 Client:
 * The user-facing layer, consisting of browser or mobile app interfaces.
 * Handles user interactions such as requests for data or actions like form submissions.
@@ -35,7 +33,7 @@ Database Layer:
 ![Arch Diag (1)](https://github.com/user-attachments/assets/00e95157-cbd3-466b-95a4-2e6d1d9662f0)
 
 ## Domain Model Diagram <br>
-latest update: January 26th 2025 <br>
+⏰ latest update: January 26th 2025 <br>
 The domain model diagram represents the concepts/entities in our system and the relationships between them. It defines how we should model our system using code by defining attributes for entities, multiplicities in relationships, access authorization and part-whole relationships. Among other entities, our system tracks Users, Orders, Inventory, and Picklists (Inventory and Manufacturing). Some of the most important features of the diagram are described below.
 * **Order_Parts**: This association class relates orders to the parts contained in them.
 * **User**: This class defines the superclass for users of our system, this class is then extended to include Admin, Manager, Staff, and QA user types.
@@ -44,8 +42,8 @@ The domain model diagram represents the concepts/entities in our system and the 
 ![final_hq_hq](https://github.com/user-attachments/assets/7407db5f-54f9-4c6f-917d-2c11f985f0d8)
 
 ## ERD Diagram
-latest update: January 14th 2025
-![Warehouse ERD (1)](https://github.com/user-attachments/assets/ecdbb3de-c235-4f58-b3e6-c15258983113)
+⏰ latest update: April 9, 2025
 
+![Warehouse ERD (2)](https://github.com/user-attachments/assets/09d11a3e-30fa-48ed-8893-c6164b956f82)
 
 
