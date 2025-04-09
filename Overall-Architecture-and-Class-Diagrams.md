@@ -2,7 +2,7 @@
 ⏰ latest update: January 12th 2025 <br>
 The diagram illustrates the structure of the system, breaking it into key components and detailing their interactions to ensure smooth functionality.
 
-### Key elements:
+### Key elements
 Client:
 * The user-facing layer, consisting of browser or mobile app interfaces.
 * Handles user interactions such as requests for data or actions like form submissions.
@@ -22,7 +22,7 @@ Database Layer:
 * Built on PostgreSQL and hosted on Supabase.
 * Ensures secure data storage, real-time updates, and provides mechanisms for data backup and recovery.
 
-### Data Flow:
+### Data Flow
 * Users visit any of the website's URLs using their device (computer, tablet, mobile, etc.)
 * The frontend (Reactjs + other libraries), which is run on nodejs, manages the routing and to the dynamic html pages.
 * When necessary, The frontend forwards requests to the backend using the Django REST framework. This happens when the frontend requires dynamic information or services provided by the backend such as login and database access.
@@ -45,5 +45,7 @@ The domain model diagram represents the concepts/entities in our system and the 
 ⏰ latest update: April 9, 2025
 
 ![Warehouse ERD (2)](https://github.com/user-attachments/assets/09d11a3e-30fa-48ed-8893-c6164b956f82)
+
+***
 
 
