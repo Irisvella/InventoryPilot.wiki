@@ -245,6 +245,8 @@ Zoom
 * Yousef Enein 40115494
 * Suha Abubakr 40120785
 * Megan Coscia 40214186
+## Location
+Virtual Zoom Meeting
 ## Minutes
 - presenting louis the following features:
   - manufacturing tasks (admin view)
