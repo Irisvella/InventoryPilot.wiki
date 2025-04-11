@@ -238,3 +238,30 @@ Zoom
    - Editing info option in inventory - yousef
 - Sidenote: Louis noted the fact that you have to re-assign a task to another employee if you want them to see that manufacturing task. He says we might have to discuss later on if he feels it should be changed.
 - Recording link: https://drive.google.com/file/d/1MrdPX6pxDGAjL9v6x6YMVD2j5rHRGTw6/view?usp=drive_link
+
+# March 6, 2025
+## Members Present
+* Andy Sun 40192040
+* Yousef Enein 40115494
+* Suha Abubakr 40120785
+* Megan Coscia 40214186
+## Minutes
+- presenting louis the following features:
+  - manufacturing tasks (admin view)
+  - kpis added (active orders, cycle time per order, picking accuracy)
+  - barcode scanner (add items manually or by barcode) in inventory
+  - inventory picklist has been updated
+- feedback:
+  - inventory pick list is slowwww
+  - label needs to be updated
+  - on employee view, picking order uses barcode to confirm item picked and have manager review
+  - shortcut nav on top present on all pages
+    - main categories with subcategory as hover dropdown
+- potential new features:
+  - ai chabot:
+    - shortcuts -> general questions and generate reports based on picklist, orders, etc
+  - orders: option to enter detail manually and uploading the json
+  - admin page: update skus and be recognized everywhere
+- louis will review the platform and provide feedback on how to rework features
+- deadline for louis to send feedback: march 22
+- can do capstone presentation with fake data
